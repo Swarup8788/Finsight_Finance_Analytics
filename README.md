@@ -3,9 +3,6 @@
 
 An interactive Power BI dashboard for monitoring financial transactions, customer behaviour, fees, taxes and transaction performance across customer segments and states.
 
-![Overview dashboard](images/dashboard_overview.png
-
-*Screenshot filtered to 2025, Business Owner, Bank Charges.*
 
 ## **Business Problem**
 
